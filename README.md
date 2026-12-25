@@ -2,7 +2,7 @@
  
 An explorable about the four forces of flight: **lift, weight, thrust and drag**. Move the sliders and see what the airplane does.
  
-**Live demo:** _add your Netlify link here_
+**Live demo:** [_add your Netlify link here_](https://airplanes-explorable.netlify.app/)
  
 ## Features
  
